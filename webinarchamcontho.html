@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Đáp Trước Webinar: Chăm Sóc Con Thơ (0-6 tuổi)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Playfair Display & Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for Beautiful UI -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        warm: {
+                            50: '#fdfbf7',
+                            100: '#fcf6ec',
+                            200: '#f7e7ce',
+                            300: '#eecfa1',
+                            400: '#e3ad70',
+                            500: '#d58c46',
+                            600: '#c57134',
+                            700: '#a35427',
+                            800: '#834123',
+                            900: '#6b351f',
+                        },
+                        sage: {
+                            50: '#f4f7f5',
+                            100: '#e5ebe6',
+                            200: '#ccd9cf',
+                            300: '#a3baa9',
+                            400: '#75947e',
+                            500: '#567860',
+                            600: '#425f4b',
+                            700: '#364d3e',
+                            800: '#2d3f33',
+                            900: '#26342b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hiệu ứng lật thẻ 3D */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .preserve-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fcf6ec;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e3ad70;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d58c46;
+        }
+        /* Smooth transitions */
+        .transition-all-500 {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-warm-50 text-stone-800 font-sans min-h-screen flex flex-col antialiased selection:bg-warm-200">
+
+    <!-- Top Navigation Bar / Brand Header -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-warm-100 shadow-sm transition-all duration-200">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Chương trình logo -->
+                <img src="logo healthiervtb (1).png" alt="Healthier VietinBank Logo" class="h-12 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                <!-- Fallback text styling if image fails to load -->
+                <div class="hidden flex flex-col justify-center">
+                    <span class="font-serif font-bold text-stone-900 text-sm tracking-wide">HEALTHIER VIETINBANK</span>
+                    <span class="text-[10px] text-warm-600 font-semibold uppercase tracking-wider">Healthy Mind • Healthy Life</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-xs font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-full border border-sage-200 hidden sm:inline-block">
+                    Webinar Đồng Hành
+                </span>
+                <a href="#qa-section" class="text-xs font-bold text-white bg-warm-600 hover:bg-warm-700 px-4 py-2 rounded-lg transition duration-150 shadow-sm">
+                    Khám phá Hỏi & Đáp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="relative bg-gradient-to-b from-warm-100 to-warm-50 border-b border-warm-200 overflow-hidden">
+        <!-- Trang trí nền -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-warm-200/30 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-sage-100/40 rounded-full blur-3xl translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 py-8 md:py-16 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sage-100 text-sage-700 mb-4 border border-sage-200 uppercase tracking-wider">
+                    <i class="fa-solid fa-child-reaching text-sm"></i> Hành trình thấu hiểu con trẻ
+                </span>
+                <h1 class="text-3xl md:text-5xl font-serif font-semibold text-stone-900 leading-tight mb-4">
+                    Giải Đáp Trước Webinar <br>
+                    <span class="text-warm-700 relative">
+                        Chăm Sóc Con Thơ (0-6 tuổi)
+                        <span class="absolute left-0 bottom-0 w-full h-1 bg-warm-300 rounded-full"></span>
+                    </span>
+                    <br><span class="text-stone-700 text-2xl md:text-3xl font-sans font-light mt-2 block">Dành Cho Cha Mẹ Bận Rộn</span>
+                </h1>
+                <p class="text-stone-600 text-base md:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                    Nơi đúc kết những câu hỏi trăn trở thực tế nhất từ các bậc phụ huynh và những gợi ý giải pháp theo góc nhìn khoa học & tinh thần giáo dục nhân văn.
+                </p>
+                
+                <!-- Thanh điều hướng nhanh (Quick Jump) -->
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="#steiner-section" class="px-5 py-2.5 rounded-full bg-sage-600 hover:bg-sage-700 text-white font-medium shadow-md hover:shadow-lg transition duration-200 flex items-center gap-2">
+                        <i class="fa-solid fa-seedling"></i> Triết Lý Steiner
+                    </a>
+                    <a href="#qa-section" class="px-5 py-2.5 rounded-full bg-warm-600 hover:bg-warm-700 text-white font-medium shadow-md hover:shadow-lg transition duration-200 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-question"></i> Hỏi Đáp Thẻ Lật
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-12 space-y-24">
+
+        <!-- SECTION 1: TRIẾT LÝ GIÁO DỤC STEINER-WALDORF -->
+        <section id="steiner-section" class="scroll-mt-24 bg-white rounded-3xl p-6 md:p-10 border border-stone-200/80 shadow-sm relative overflow-hidden">
+            <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-sage-50 rounded-full -z-10"></div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-sage-100 text-sage-800 mb-3 uppercase tracking-wider">
+                        Kiến Thức Cốt Lõi
+                    </span>
+                    <h2 class="text-2xl md:text-4xl font-serif font-bold text-stone-900">
+                        Sơ Lược Triết Lý Giáo Dục Steiner-Waldorf
+                    </h2>
+                    <p class="text-stone-500 text-sm md:text-base mt-2">
+                        Phương pháp nuôi dạy tôn trọng sự tự nhiên, đánh thức ý chí và tâm hồn phong phú của đứa trẻ.
+                    </p>
+                </div>
+
+                <!-- Tóm tắt các khía cạnh chủ chốt -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 my-10">
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif font-semibold text-stone-800 text-lg">1. Sức mạnh của Nhịp điệu</h3>
+                                <p class="text-stone-600 text-sm mt-1 leading-relaxed">
+                                    Mọi hoạt động (ăn, chơi, ngủ, học) cần lặp lại theo nhịp điệu sinh học của vũ trụ. Nhịp điệu nhất quán đem lại cho trẻ mầm non cảm giác an toàn sâu thẳm trong tiềm thức, giảm bớt căng thẳng quấy khóc không rõ nguyên nhân.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif font-semibold text-stone-800 text-lg">2. Giáo dục qua Gương mẫu & Bắt chước</h3>
+                                <p class="text-stone-600 text-sm mt-1 leading-relaxed">
+                                    Ở giai đoạn 0-7 tuổi, trẻ học không qua giảng giải lý thuyết mà chủ yếu qua bắt chước môi trường xung quanh. Do đó, người lớn chân thật, lành mạnh, bận rộn nhưng an yên chính là "giáo cụ" tốt nhất cho con.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-cloud-sun"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif font-semibold text-stone-800 text-lg">3. Tôn trọng Trí tưởng tượng</h3>
+                                <p class="text-stone-600 text-sm mt-1 leading-relaxed">
+                                    Giai đoạn 4-6 tuổi trẻ sống mạnh mẽ bằng tư duy hình ảnh và biểu tượng. Việc áp dụng các phân tích logic, máy móc quá sớm dễ bóp nghẹt tính linh hoạt trong não bộ của trẻ và làm nghèo nàn thế giới nội tâm của chúng.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-running"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif font-semibold text-stone-800 text-lg">4. Vận động để Kiến tạo Ý chí</h3>
+                                <p class="text-stone-600 text-sm mt-1 leading-relaxed">
+                                    Hoạt động tay chân tự do, chơi ngoài thiên nhiên là nền tảng tối thượng. Việc ép buộc con ngồi im liên tục sẽ kìm hãm sự phát triển thể chất và vô tình dập tắt đi "ý chí độc lập" trong con khi trưởng thành.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banner nhỏ trích dẫn truyền cảm hứng -->
+                <div class="bg-sage-50 border border-sage-100 rounded-2xl p-6 text-center italic text-sage-800 relative">
+                    <span class="absolute top-2 left-4 text-6xl text-sage-200/50 font-serif leading-none">“</span>
+                    <p class="relative z-10 text-sm md:text-base">
+                        "Nhiệm vụ tối thượng của giáo dục không phải là nhồi nhét kiến thức sẵn có, mà là giúp trẻ khai mở những năng lực tiềm ẩn bên trong, để khi lớn lên, con có thể tự bước đi trên con đường của riêng mình bằng lòng can đảm và sự tự tin."
+                    </p>
+                    <span class="block mt-2 text-xs font-semibold text-sage-600 not-italic">— Triết lý Steiner-Waldorf</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CÂU HỎI & GIẢI ĐÁP -->
+        <section id="qa-section" class="scroll-mt-24">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-4xl font-serif font-bold text-stone-900 mb-2">
+                    <i class="fa-solid fa-circle-question text-warm-500 mr-2"></i>Góc Giải Đáp Cho Cha Mẹ
+                </h2>
+                <p class="text-stone-500 max-w-xl mx-auto">
+                    Bấm vào từng thẻ câu hỏi dưới đây để lật xem câu trả lời và những gợi ý tương tác từ chuyên gia.
+                </p>
+                <div class="mt-4 flex justify-center gap-3">
+                    <button id="btn-flip-all-q" class="text-xs font-semibold px-3 py-1.5 bg-stone-100 hover:bg-stone-200 rounded border border-stone-300 text-stone-700 transition" onclick="flipAll(false)">
+                        <i class="fa-solid fa-eye mr-1"></i> Xem toàn bộ Câu hỏi
+                    </button>
+                    <button id="btn-flip-all-a" class="text-xs font-semibold px-3 py-1.5 bg-stone-100 hover:bg-stone-200 rounded border border-stone-300 text-stone-700 transition" onclick="flipAll(true)">
+                        <i class="fa-solid fa-reply-all mr-1"></i> Lật xem toàn bộ Đáp án
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Thẻ Hỏi Đáp -->
+            <div id="qa-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 perspective-1000">
+                <!-- Thẻ 1 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <!-- Mặt trước (Hỏi) -->
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-warm-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-warm-400 font-bold text-lg mr-2 mb-2">01</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-100 text-warm-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-baby mr-1"></i> Trẻ dưới 1 tuổi
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Chế độ ăn uống như thế nào là phù hợp để đảm bảo dinh dưỡng cho trẻ dưới 1 tuổi theo từng giai đoạn?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <!-- Mặt sau (Đáp) -->
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-4 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <p class="text-stone-700 text-sm leading-relaxed whitespace-pre-line">
+                                    Sữa mẹ nên là nguồn dinh dưỡng chính trong 6 tháng đầu và khi trẻ bắt đầu tập bò, việc bắt đầu ăn dặm để bổ sung sắt và các dưỡng chất khác là cần thiết và cũng là để cơ hàm của trẻ được kích thích để chuẩn bị cho việc tập nói.
+                                </p>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 2 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-sage-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-sage-400 font-bold text-lg mr-2 mb-2">02</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-sage-100 text-sage-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-moon mr-1"></i> Sơ sinh & Năm đầu đời
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm sao để xử lý nhẹ nhàng và bớt căng thẳng khi con hay quấy khóc vào khung giờ cố định (8-9 giờ tối) không rõ nguyên nhân?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-4 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <p class="text-stone-700 text-sm leading-relaxed whitespace-pre-line">
+                                    Việc quấy khóc vào buổi tối thường cho thấy ban ngày trẻ bị căng thẳng một điều gì đó chưa được giải toả. Hãy tìm hiểu kĩ nguyên nhân!
+                                </p>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 3 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-warm-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-warm-400 font-bold text-lg mr-2 mb-2">03</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-100 text-warm-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-child mr-1"></i> Mầm non (0-6 tuổi)
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm sao để con được lớn lên trong hạnh phúc và biết cách tự bảo vệ mình?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-4 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <ul class="text-stone-700 text-sm space-y-2 mt-2">
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-warm-600 mt-1"><i class="fa-solid fa-circle text-[8px]"></i></span>
+                                        <strong>Nhịp điệu:</strong> Tạo thói quen hoạt động ăn ngủ, sinh hoạt đều đặn mỗi ngày.
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-warm-600 mt-1"><i class="fa-solid fa-circle text-[8px]"></i></span>
+                                        <strong>Tình yêu:</strong> Sự kết nối, bao bọc và cảm giác an toàn vững chãi.
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-warm-600 mt-1"><i class="fa-solid fa-circle text-[8px]"></i></span>
+                                        <span><strong>Hoạt động chân tay thoải mái ở độ tuổi mầm non:</strong> Việc bắt trẻ ngồi một chỗ liên tục khiến trẻ không phát triển được ý chí để lớn lên lành mạnh và tự biết bảo vệ mình.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 4 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-sage-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-sage-400 font-bold text-lg mr-2 mb-2">04</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-sage-100 text-sage-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Trí tưởng tượng (4-6 tuổi)
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Nên cư xử như thế nào khi con đang ở giai đoạn tưởng tượng, thường xuyên kể những câu chuyện không có thật như thật?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-3 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <div class="text-stone-700 text-xs space-y-2 leading-relaxed">
+                                    <p><strong>TH1: Trẻ sống trong thế giới tưởng tượng</strong> (VD: Gặp nàng tiên, cưỡi rồng). <br><em>Cách ứng phó:</em> Đừng phủ nhận, hãy nuôi dưỡng: <span class="italic text-stone-600">"Con kể tiếp mẹ nghe xem nào!"</span></p>
+                                    <p><strong>TH2: Trẻ che giấu sự thật</strong> (VD: Làm vỡ cốc rồi đổ cho mèo). <br><em>Cách ứng phó:</em> Không phán xét dồn ép, tập trung vào sự thật chân thật: <span class="italic text-stone-600">"Mẹ thấy cái cốc rơi từ tay con. Giờ mẹ con mình cùng dọn nhé!"</span></p>
+                                    <p class="text-[11px] bg-warm-100 p-1.5 rounded text-stone-600 border-l-2 border-warm-500">
+                                        Trẻ nhỏ tổn thương không phải do tưởng tượng nhiều, mà do người lớn phá vỡ thế giới tưởng tượng bằng thái độ duy lý quá sớm. Khi con nói dưới gầm giường có quái vật, hãy tìm hiểu xem con đang bất an điều gì.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 5 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-warm-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-warm-400 font-bold text-lg mr-2 mb-2">05</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-100 text-warm-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-face-smile mr-1"></i> Mẫu giáo lớn (4-6 tuổi)
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm thế nào để cải thiện sự nhút nhát, giúp con tự tin hơn khi tham gia các hoạt động và chủ động chia sẻ cảm xúc, ý kiến?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-3 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <div class="text-stone-700 text-xs space-y-2 leading-relaxed">
+                                    <p>• Phân biệt: Con <strong>thận trọng, ít nói bẩm sinh</strong> (không cần can thiệp) hay do bị <strong>phán xét nhiều</strong> dẫn đến rụt rè?</p>
+                                    <p>• Trẻ nhút nhát do cảm nhận được người lớn phán xét liên tục (Ví dụ: "Làm thế là sai rồi", "Dốt thế",...). Không có đứa trẻ dốt, chỉ có phương pháp dạy chưa đúng.</p>
+                                    <p>• <strong>Giải pháp:</strong> Ghi nhận điểm mạnh tích cực bằng lời nói cụ thể: <span class="italic text-stone-600">"Mẹ tự hào vì con luôn thận trọng trước khi nói, con luôn dịu dàng không muốn ai tổn thương..."</span></p>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 6 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-sage-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-sage-400 font-bold text-lg mr-2 mb-2">06</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-sage-100 text-sage-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-graduation-cap mr-1"></i> Chuẩn bị vào Lớp 1 (5-6 tuổi)
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm thế nào để tạo thói quen chủ động ngồi vào bàn học và chịu học chữ cho bé chuẩn bị vào lớp 1 khi con chỉ thích chơi?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-3 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <ul class="text-stone-700 text-xs space-y-1.5 list-disc list-inside">
+                                    <li>Cho con có đủ thời gian chơi tự do để con bớt "thèm chơi".</li>
+                                    <li>Tạo một <strong>nhịp điệu sinh hoạt đều đặn</strong> mỗi ngày là cách tốt nhất để con tự giác học.</li>
+                                    <li>Đừng tạo áp lực cực đoan biến chiếc bàn học thành nỗi ám ảnh tra tấn tinh thần trẻ.</li>
+                                    <li>Hỗ trợ trẻ hiểu bản chất sâu sắc của vấn đề thay vì chỉ học vẹt các mẹo ở trường. (Chi tiết sẽ thảo luận sâu ở webinar).</li>
+                                </ul>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 7 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-warm-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-warm-400 font-bold text-lg mr-2 mb-2">07</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-100 text-warm-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-school mr-1"></i> Giai đoạn Tiểu học
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm thế nào để cải thiện tình trạng "cuộc chiến" căng thẳng mỗi tối khi kèm con học bài (con khóc lóc, mẹ gào rát cổ) và hỗ trợ khi con tiếp thu chậm?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-3 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <ul class="text-stone-700 text-xs space-y-1.5 list-disc list-inside">
+                                    <li>Cho con có đủ thời gian chơi tự do để con bớt "thèm chơi".</li>
+                                    <li>Tạo một <strong>nhịp điệu sinh hoạt đều đặn</strong> mỗi ngày là cách tốt nhất để con tự giác học.</li>
+                                    <li>Đừng tạo áp lực cực đoan biến chiếc bàn học thành nỗi ám ảnh tra tấn tinh thần trẻ.</li>
+                                    <li>Hỗ trợ trẻ hiểu bản chất sâu sắc của vấn đề thay vì chỉ học vẹt các mẹo ở trường. (Chi tiết sẽ thảo luận sâu ở webinar).</li>
+                                </ul>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 8 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-sage-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-sage-400 font-bold text-lg mr-2 mb-2">08</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-sage-100 text-sage-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-book-reader mr-1"></i> Trẻ đã đi học
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm sao để con có thể tự học ở nhà hiệu quả dưới sự giám sát từ xa của mẹ hoặc người lớn?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-3 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <ul class="text-stone-700 text-xs space-y-1.5 list-disc list-inside">
+                                    <li>Cho con có đủ thời gian chơi tự do để con bớt "thèm chơi".</li>
+                                    <li>Tạo một <strong>nhịp điệu sinh hoạt đều đặn</strong> mỗi ngày là cách tốt nhất để con tự giác học.</li>
+                                    <li>Đừng tạo áp lực cực đoan biến chiếc bàn học thành nỗi ám ảnh tra tấn tinh thần trẻ.</li>
+                                    <li>Hỗ trợ trẻ hiểu bản chất sâu sắc của vấn đề thay vì chỉ học vẹt các mẹo ở trường. (Chi tiết sẽ thảo luận sâu ở webinar).</li>
+                                </ul>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 9 -->
+                <div class="qa-card group h-[320px] cursor-pointer" onclick="toggleCard(this)">
+                    <div class="card-inner w-full h-full relative preserve-3d transition-all-500 rounded-2xl shadow-sm hover:shadow-md border border-stone-200/60 bg-white">
+                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-6 flex flex-col justify-between bg-white overflow-hidden">
+                            <div class="absolute top-0 right-0 w-16 h-16 bg-warm-100/50 rounded-bl-full flex items-center justify-center pointer-events-none">
+                                <span class="text-warm-400 font-bold text-lg mr-2 mb-2">09</span>
+                            </div>
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-100 text-warm-700 mb-4 uppercase tracking-wider">
+                                    <i class="fa-solid fa-heart mr-1"></i> Dành Cho Cha Mẹ (Mọi độ tuổi)
+                                </span>
+                                <h3 class="font-serif text-lg font-semibold text-stone-800 leading-snug mt-2 group-hover:text-warm-700 transition-colors">
+                                    Làm thế nào để cha mẹ tự tin hơn trong việc định hướng những việc quan trọng cho tương lai của con?
+                                </h3>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-stone-100 pt-3 mt-auto">
+                                <span class="font-medium text-warm-500"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để lật xem đáp án</span>
+                                <span>HỎI</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-6 flex flex-col justify-between bg-warm-50 overflow-y-auto border-2 border-warm-400">
+                            <div>
+                                <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded bg-warm-200 text-warm-800 mb-4 uppercase tracking-wider">
+                                    ĐÁP ÁN
+                                </span>
+                                <p class="text-stone-700 text-sm leading-relaxed mb-3">
+                                    Bố mẹ cần định vị rõ ràng và sâu sắc: <strong>Điều gì là quan trọng nhất cho tương lai của con?</strong>
+                                </p>
+                                <div class="grid grid-cols-2 gap-2 text-xs text-stone-600 mb-3 bg-white p-2.5 rounded border border-warm-200">
+                                    <span><i class="fa-solid fa-circle-dollar-to-slot text-amber-500 mr-1"></i> Tiền bạc?</span>
+                                    <span><i class="fa-solid fa-crown text-amber-500 mr-1"></i> Địa vị xã hội?</span>
+                                    <span><i class="fa-solid fa-house-chimney text-amber-500 mr-1"></i> Nhà cửa?</span>
+                                    <span><i class="fa-solid fa-brain text-amber-500 mr-1"></i> Chiều sâu nội tâm?</span>
+                                    <span><i class="fa-solid fa-shield-halved text-amber-500 mr-1"></i> Bản lĩnh?</span>
+                                    <span><i class="fa-solid fa-heart-pulse text-amber-500 mr-1"></i> Yêu thương?</span>
+                                </div>
+                                <p class="text-stone-700 text-xs">
+                                    Khi cha mẹ thấu triệt và xác định được giá trị cốt lõi cuối cùng mình muốn trao đi, mọi quyết định định hướng đường dài cho con sẽ tự khắc trở nên rõ ràng và nhẹ nhàng hơn rất nhiều.
+                                </p>
+                            </div>
+                            <div class="flex items-center justify-between text-stone-400 text-xs border-t border-warm-200 pt-3 mt-4">
+                                <span class="font-medium text-warm-600"><i class="fa-solid fa-arrows-rotate mr-1"></i> Nhấp để xem lại câu hỏi</span>
+                                <span class="font-bold text-warm-600">ĐÁP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800 mt-16 text-xs md:text-sm">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <!-- Footer Logo -->
+                    <img src="logo healthiervtb (1).png" alt="Healthier VietinBank Logo" class="h-10 w-auto object-contain bg-white p-1 rounded-md" onerror="this.style.display='none';">
+                    <span class="font-serif font-bold text-white text-base tracking-wide">Webinar Chăm Sóc Con Thơ</span>
+                </div>
+                <p class="text-stone-400 leading-relaxed max-w-sm">
+                    Buổi chia sẻ nằm trong chuỗi hoạt động nâng cao hạnh phúc toàn diện cho cán bộ nhân viên VietinBank.
+                </p>
+            </div>
+            
+            <div class="space-y-2">
+                <h4 class="text-white font-semibold text-sm">Nguồn Tham Khảo Chính</h4>
+                <ul class="space-y-1 text-stone-500">
+                    <li>• Sách Giáo dục Steiner - Triết lý & Thực hành</li>
+                    <li>• Hiệp hội Giáo dục Waldorf Quốc tế</li>
+                    <li>• Tâm lý học trẻ em mầm non & giáo dục sớm</li>
+                </ul>
+            </div>
+
+            <div class="space-y-2">
+                <h4 class="text-white font-semibold text-sm">Liên hệ ban tổ chức</h4>
+                <p class="text-stone-500"><i class="fa-regular fa-envelope mr-1.5"></i> healthiervtb@vietinbank.vn</p>
+                <div class="flex gap-3 pt-2 text-stone-400 text-lg">
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 text-center mt-12 pt-6 border-t border-stone-800 text-stone-600 text-xs">
+            <p>© 2026 Webinar Chăm Sóc Con Thơ. Toàn bộ nội dung mang tính giáo dục và chia sẻ kinh nghiệm lành mạnh.</p>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 w-10 h-10 rounded-full bg-stone-800 hover:bg-stone-700 text-white shadow-lg flex items-center justify-center text-sm transition-all duration-200 z-50 hover:scale-105">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Script Tương Tác -->
+    <script>
+        // Lật riêng lẻ từng thẻ
+        function toggleCard(card) {
+            const inner = card.querySelector('.card-inner');
+            inner.classList.toggle('rotate-y-180');
+        }
+
+        // Lật đồng loạt toàn bộ thẻ sang Câu hỏi (mặt trước) hoặc Đáp án (mặt sau)
+        function flipAll(showAnswers) {
+            const cards = document.querySelectorAll('.card-inner');
+            cards.forEach(card => {
+                if (showAnswers) {
+                    card.classList.add('rotate-y-180');
+                } else {
+                    card.classList.remove('rotate-y-180');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
